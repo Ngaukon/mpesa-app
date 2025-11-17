@@ -1,0 +1,1 @@
+# A simple OOP project that simulates an Mpesa application to showcase Encapsulation, Inheritance and Polymorphism
